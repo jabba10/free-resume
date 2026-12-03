@@ -944,81 +944,25 @@ const executiveDesignTokens = `
 `;
 
 // ============================================================================
-// USA STATES DATA
-// ============================================================================
-const usaStates = [
-  { name: "Alabama", abbreviation: "AL", capital: "Montgomery", keyIndustries: "Aerospace, Agriculture, Automotive, Healthcare", majorEmployers: "Boeing, Mercedes-Benz, Honda, UAB Health", population: "5,024,279", unemployment: "2.8%" },
-  { name: "Alaska", abbreviation: "AK", capital: "Juneau", keyIndustries: "Oil & Gas, Fishing, Tourism, Federal Government", majorEmployers: "ConocoPhillips, State of Alaska, Providence Health", population: "733,391", unemployment: "3.2%" },
-  { name: "Arizona", abbreviation: "AZ", capital: "Phoenix", keyIndustries: "Technology, Healthcare, Aerospace, Tourism", majorEmployers: "Intel, Banner Health, Raytheon, Mayo Clinic", population: "7,359,197", unemployment: "3.5%" },
-  { name: "Arkansas", abbreviation: "AR", capital: "Little Rock", keyIndustries: "Retail, Agriculture, Logistics, Manufacturing", majorEmployers: "Walmart, Tyson Foods, J.B. Hunt, Baptist Health", population: "3,025,891", unemployment: "3.1%" },
-  { name: "California", abbreviation: "CA", capital: "Sacramento", keyIndustries: "Technology, Entertainment, Agriculture, Aerospace", majorEmployers: "Apple, Google, Kaiser Permanente, Netflix", population: "39,538,223", unemployment: "4.1%" },
-  { name: "Colorado", abbreviation: "CO", capital: "Denver", keyIndustries: "Aerospace, Technology, Tourism, Energy", majorEmployers: "Lockheed Martin, UCHealth, Ball Corporation", population: "5,773,714", unemployment: "3.3%" },
-  { name: "Connecticut", abbreviation: "CT", capital: "Hartford", keyIndustries: "Finance, Insurance, Healthcare, Aerospace", majorEmployers: "Aetna, Travelers, Pfizer, Pratt & Whitney", population: "3,605,944", unemployment: "3.4%" },
-  { name: "Delaware", abbreviation: "DE", capital: "Dover", keyIndustries: "Finance, Chemicals, Healthcare, Agriculture", majorEmployers: "Bank of America, Chemours, ChristianaCare", population: "989,948", unemployment: "3.0%" },
-  { name: "Florida", abbreviation: "FL", capital: "Tallahassee", keyIndustries: "Tourism, Healthcare, Aerospace, Agriculture", majorEmployers: "Publix, AdventHealth, Disney, SpaceX", population: "21,538,187", unemployment: "2.9%" },
-  { name: "Georgia", abbreviation: "GA", capital: "Atlanta", keyIndustries: "Logistics, Film, Technology, Agriculture", majorEmployers: "Delta Air Lines, Home Depot, Coca-Cola, UPS", population: "10,711,908", unemployment: "3.1%" },
-  { name: "Hawaii", abbreviation: "HI", capital: "Honolulu", keyIndustries: "Tourism, Defense, Agriculture, Healthcare", majorEmployers: "U.S. Pacific Command, Hawaiian Airlines, Kaiser Permanente", population: "1,455,271", unemployment: "3.0%" },
-  { name: "Idaho", abbreviation: "ID", capital: "Boise", keyIndustries: "Agriculture, Technology, Manufacturing, Tourism", majorEmployers: "Micron, St. Alphonsus, Simplot, Lamb Weston", population: "1,839,106", unemployment: "2.7%" },
-  { name: "Illinois", abbreviation: "IL", capital: "Springfield", keyIndustries: "Finance, Manufacturing, Agriculture, Technology", majorEmployers: "Boeing, Advocate Aurora, Abbott, Caterpillar", population: "12,812,508", unemployment: "3.6%" },
-  { name: "Indiana", abbreviation: "IN", capital: "Indianapolis", keyIndustries: "Manufacturing, Agriculture, Logistics, Healthcare", majorEmployers: "Eli Lilly, Anthem, Cummins, Steel Dynamics", population: "6,785,528", unemployment: "3.0%" },
-  { name: "Iowa", abbreviation: "IA", capital: "Des Moines", keyIndustries: "Agriculture, Manufacturing, Insurance, Renewable Energy", majorEmployers: "Principal Financial, John Deere, UnityPoint Health", population: "3,190,369", unemployment: "2.8%" },
-  { name: "Kansas", abbreviation: "KS", capital: "Topeka", keyIndustries: "Aerospace, Agriculture, Energy, Healthcare", majorEmployers: "Spirit AeroSystems, Koch Industries, Cerner", population: "2,937,880", unemployment: "2.9%" },
-  { name: "Kentucky", abbreviation: "KY", capital: "Frankfort", keyIndustries: "Automotive, Agriculture, Healthcare, Logistics", majorEmployers: "Ford, UPS, Baptist Health, Toyota", population: "4,509,394", unemployment: "3.2%" },
-  { name: "Louisiana", abbreviation: "LA", capital: "Baton Rouge", keyIndustries: "Oil & Gas, Petrochemicals, Agriculture, Tourism", majorEmployers: "ExxonMobil, Ochsner Health, Chevron", population: "4,657,757", unemployment: "3.4%" },
-  { name: "Maine", abbreviation: "ME", capital: "Augusta", keyIndustries: "Healthcare, Tourism, Fishing, Manufacturing", majorEmployers: "MaineHealth, L.L.Bean, Bath Iron Works", population: "1,362,359", unemployment: "3.0%" },
-  { name: "Maryland", abbreviation: "MD", capital: "Annapolis", keyIndustries: "Federal Government, Biotechnology, Cybersecurity, Healthcare", majorEmployers: "Johns Hopkins, NIH, Lockheed Martin, Northrop Grumman", population: "6,165,129", unemployment: "2.8%" },
-  { name: "Massachusetts", abbreviation: "MA", capital: "Boston", keyIndustries: "Biotechnology, Education, Finance, Technology", majorEmployers: "Mass General Brigham, MIT, Raytheon, Fidelity", population: "6,984,723", unemployment: "3.2%" },
-  { name: "Michigan", abbreviation: "MI", capital: "Lansing", keyIndustries: "Automotive, Manufacturing, Healthcare, Technology", majorEmployers: "Ford, GM, Henry Ford Health, Dow", population: "10,077,331", unemployment: "3.5%" },
-  { name: "Minnesota", abbreviation: "MN", capital: "St. Paul", keyIndustries: "Healthcare, Retail, Manufacturing, Agriculture", majorEmployers: "Mayo Clinic, Target, UnitedHealth Group, 3M", population: "5,706,494", unemployment: "2.7%" },
-  { name: "Mississippi", abbreviation: "MS", capital: "Jackson", keyIndustries: "Agriculture, Manufacturing, Healthcare, Aerospace", majorEmployers: "Nissan, Baptist Memorial, Ingalls Shipbuilding", population: "2,961,279", unemployment: "3.3%" },
-  { name: "Missouri", abbreviation: "MO", capital: "Jefferson City", keyIndustries: "Aerospace, Agriculture, Healthcare, Logistics", majorEmployers: "Boeing, Mercy Health, Cerner, Express Scripts", population: "6,154,913", unemployment: "3.0%" },
-  { name: "Montana", abbreviation: "MT", capital: "Helena", keyIndustries: "Agriculture, Mining, Tourism, Healthcare", majorEmployers: "NorthWestern Energy, Billings Clinic, Stillwater Mining", population: "1,084,225", unemployment: "2.8%" },
-  { name: "Nebraska", abbreviation: "NE", capital: "Lincoln", keyIndustries: "Agriculture, Insurance, Transportation, Healthcare", majorEmployers: "Berkshire Hathaway, Union Pacific, Nebraska Medicine", population: "1,961,504", unemployment: "2.6%" },
-  { name: "Nevada", abbreviation: "NV", capital: "Carson City", keyIndustries: "Tourism, Mining, Logistics, Technology", majorEmployers: "MGM Resorts, Switch, Tesla, Renown Health", population: "3,104,614", unemployment: "3.4%" },
-  { name: "New Hampshire", abbreviation: "NH", capital: "Concord", keyIndustries: "Healthcare, Manufacturing, Technology, Tourism", majorEmployers: "Dartmouth-Hitchcock, BAE Systems, Fidelity", population: "1,377,529", unemployment: "2.5%" },
-  { name: "New Jersey", abbreviation: "NJ", capital: "Trenton", keyIndustries: "Pharmaceuticals, Finance, Logistics, Technology", majorEmployers: "Johnson & Johnson, Merck, RWJBarnabas, Amazon", population: "9,288,994", unemployment: "3.3%" },
-  { name: "New Mexico", abbreviation: "NM", capital: "Santa Fe", keyIndustries: "Federal Government, Energy, Aerospace, Healthcare", majorEmployers: "Los Alamos National Lab, Sandia, Presbyterian Healthcare", population: "2,117,522", unemployment: "3.6%" },
-  { name: "New York", abbreviation: "NY", capital: "Albany", keyIndustries: "Finance, Media, Healthcare, Technology", majorEmployers: "JPMorgan Chase, Mount Sinai, IBM, Pfizer", population: "20,201,249", unemployment: "4.0%" },
-  { name: "North Carolina", abbreviation: "NC", capital: "Raleigh", keyIndustries: "Banking, Biotechnology, Agriculture, Technology", majorEmployers: "Bank of America, Duke Health, Red Hat, Lowe's", population: "10,439,388", unemployment: "3.1%" },
-  { name: "North Dakota", abbreviation: "ND", capital: "Bismarck", keyIndustries: "Energy, Agriculture, Aerospace, Healthcare", majorEmployers: "Sanford Health, Basin Electric, Bobcat Company", population: "779,094", unemployment: "2.4%" },
-  { name: "Ohio", abbreviation: "OH", capital: "Columbus", keyIndustries: "Manufacturing, Healthcare, Aerospace, Agriculture", majorEmployers: "Cleveland Clinic, Procter & Gamble, Honda, Nationwide", population: "11,799,448", unemployment: "3.2%" },
-  { name: "Oklahoma", abbreviation: "OK", capital: "Oklahoma City", keyIndustries: "Energy, Aerospace, Agriculture, Healthcare", majorEmployers: "Devon Energy, OU Health, American Airlines, Boeing", population: "3,959,353", unemployment: "3.1%" },
-  { name: "Oregon", abbreviation: "OR", capital: "Salem", keyIndustries: "Technology, Agriculture, Manufacturing, Healthcare", majorEmployers: "Intel, Providence Health, Nike, Columbia Sportswear", population: "4,237,256", unemployment: "3.4%" },
-  { name: "Pennsylvania", abbreviation: "PA", capital: "Harrisburg", keyIndustries: "Healthcare, Manufacturing, Finance, Agriculture", majorEmployers: "UPMC, Geisinger, Comcast, Hershey", population: "13,002,700", unemployment: "3.3%" },
-  { name: "Rhode Island", abbreviation: "RI", capital: "Providence", keyIndustries: "Healthcare, Manufacturing, Tourism, Education", majorEmployers: "Lifespan, CVS Health, Electric Boat, Brown University", population: "1,097,379", unemployment: "3.0%" },
-  { name: "South Carolina", abbreviation: "SC", capital: "Columbia", keyIndustries: "Automotive, Aerospace, Manufacturing, Tourism", majorEmployers: "BMW, Boeing, Prisma Health, Michelin", population: "5,118,425", unemployment: "3.0%" },
-  { name: "South Dakota", abbreviation: "SD", capital: "Pierre", keyIndustries: "Agriculture, Healthcare, Finance, Tourism", majorEmployers: "Avera Health, Sanford Health, Citibank", population: "886,667", unemployment: "2.5%" },
-  { name: "Tennessee", abbreviation: "TN", capital: "Nashville", keyIndustries: "Healthcare, Automotive, Logistics, Music/Entertainment", majorEmployers: "HCA Healthcare, Nissan, FedEx, Vanderbilt Health", population: "6,910,840", unemployment: "3.0%" },
-  { name: "Texas", abbreviation: "TX", capital: "Austin", keyIndustries: "Energy, Technology, Healthcare, Aerospace", majorEmployers: "ExxonMobil, Dell, HCA, SpaceX, AT&T", population: "29,145,505", unemployment: "3.5%" },
-  { name: "Utah", abbreviation: "UT", capital: "Salt Lake City", keyIndustries: "Technology, Aerospace, Healthcare, Tourism", majorEmployers: "Adobe, Intermountain Healthcare, Northrop Grumman", population: "3,271,616", unemployment: "2.6%" },
-  { name: "Vermont", abbreviation: "VT", capital: "Montpelier", keyIndustries: "Healthcare, Manufacturing, Agriculture, Tourism", majorEmployers: "University of Vermont Health, Ben & Jerry's, GlobalFoundries", population: "643,077", unemployment: "2.7%" },
-  { name: "Virginia", abbreviation: "VA", capital: "Richmond", keyIndustries: "Federal Government, Technology, Defense, Agriculture", majorEmployers: "Northrop Grumman, Inova Health, Capital One, Booz Allen", population: "8,631,393", unemployment: "2.9%" },
-  { name: "Washington", abbreviation: "WA", capital: "Olympia", keyIndustries: "Technology, Aerospace, Agriculture, Healthcare", majorEmployers: "Amazon, Microsoft, Boeing, Providence Health", population: "7,705,281", unemployment: "3.2%" },
-  { name: "West Virginia", abbreviation: "WV", capital: "Charleston", keyIndustries: "Energy, Healthcare, Manufacturing, Tourism", majorEmployers: "WVU Medicine, Appalachian Power, Toyota", population: "1,793,716", unemployment: "3.4%" },
-  { name: "Wisconsin", abbreviation: "WI", capital: "Madison", keyIndustries: "Manufacturing, Agriculture, Healthcare, Tourism", majorEmployers: "Harley-Davidson, Epic Systems, Aurora Health, Johnson Controls", population: "5,893,718", unemployment: "2.9%" },
-  { name: "Wyoming", abbreviation: "WY", capital: "Cheyenne", keyIndustries: "Energy, Mining, Tourism, Agriculture", majorEmployers: "Cloud Peak Energy, Campbell County Health, Union Pacific", population: "576,851", unemployment: "3.1%" }
-];
-
-// ============================================================================
 // INDUSTRY GUIDANCE & PRINCIPLES
 // ============================================================================
 const industryGuidance = [
-  { title: "Medical & Healthcare Resumes", description: "Tips for highlighting clinical certifications (RN, LPN, NP), EHR systems experience, and patient outcome metrics. Include state license information where applicable for USA jobs." },
-  { title: "Technology & IT Resumes", description: "Ideas for showcasing programming languages, frameworks, cloud platforms (AWS, Azure), and quantifiable project impacts based on US tech company requirements." },
-  { title: "Finance & Accounting Resumes", description: "Guidance on featuring CPA, CFA, or Series licenses, regulatory compliance experience (SOX, GAAP), and financial metrics for Wall Street and US financial institutions." },
-  { title: "Federal & Government Resumes (USAJOBS)", description: "Complete guide to federal applications including USAJOBS formatting, KSA statements, GS grade equivalents, and security clearance requirements." },
-  { title: "Manufacturing & Industrial Resumes", description: "Suggestions for including OSHA safety certifications, equipment expertise, lean manufacturing experience, and production metrics for US factories." },
-  { title: "Retail & Customer Service Resumes", description: "Ideas for presenting sales metrics, customer satisfaction scores, team leadership, and POS system proficiency for American retailers." },
-  { title: "Education & Teaching Resumes", description: "Tips for including state teaching certifications, curriculum development experience, and student achievement data for US schools." },
+  { title: "Medical & Healthcare Resumes", description: "Tips for highlighting clinical certifications (RN, LPN, NP), EHR systems experience, and patient outcome metrics. Include state license information where applicable for healthcare jobs." },
+  { title: "Technology & IT Resumes", description: "Ideas for showcasing programming languages, frameworks, cloud platforms (AWS, Azure), and quantifiable project impacts based on tech company requirements." },
+  { title: "Finance & Accounting Resumes", description: "Guidance on featuring CPA, CFA, or Series licenses, regulatory compliance experience (SOX, GAAP), and financial metrics for financial institutions." },
+  { title: "Federal & Government Resumes", description: "Complete guide to federal applications including USAJOBS formatting, KSA statements, GS grade equivalents, and security clearance requirements." },
+  { title: "Manufacturing & Industrial Resumes", description: "Suggestions for including OSHA safety certifications, equipment expertise, lean manufacturing experience, and production metrics for factories." },
+  { title: "Retail & Customer Service Resumes", description: "Ideas for presenting sales metrics, customer satisfaction scores, team leadership, and POS system proficiency for retailers." },
+  { title: "Education & Teaching Resumes", description: "Tips for including state teaching certifications, curriculum development experience, and student achievement data for schools." },
   { title: "Skilled Trades Resumes", description: "Guidance on listing journeyman/master licenses, union affiliations, specialized equipment certifications, and project completion records." }
 ];
 
 const corePrinciples = [
-  { title: "ATS Optimization for US Employers", description: "98% of Fortune 500 companies use Applicant Tracking Systems. Use standard section headings, avoid tables/graphics, and incorporate keywords from job descriptions naturally." },
-  { title: "Quantifiable Achievements", description: "US recruiters prefer metrics: 'Increased sales by 27%' outperforms 'Responsible for sales'. Use $, %, and time metrics wherever possible." },
-  { title: "Skills-First Hybrid Format", description: "2026 data shows skills-first resumes with reverse-chronological experience increase interview rates by 34% for US job seekers." },
+  { title: "ATS Optimization", description: "98% of Fortune 500 companies use Applicant Tracking Systems. Use standard section headings, avoid tables/graphics, and incorporate keywords from job descriptions naturally." },
+  { title: "Quantifiable Achievements", description: "Recruiters prefer metrics: 'Increased sales by 27%' outperforms 'Responsible for sales'. Use $, %, and time metrics wherever possible." },
+  { title: "Skills-First Hybrid Format", description: "2026 data shows skills-first resumes with reverse-chronological experience increase interview rates by 34% for job seekers." },
   { title: "Federal Resume Specifics (USAJOBS)", description: "USAJOBS requires detailed narratives: duties, accomplishments, hours/week, salary, supervisor contact. Never abbreviate; spell out all acronyms on first use." },
-  { title: "State License & Certification Display", description: "For licensed professions (nursing, engineering, teaching), prominently display state license number, expiration date, and issuing board per US state requirements." }
+  { title: "State License & Certification Display", description: "For licensed professions (nursing, engineering, teaching), prominently display state license number, expiration date, and issuing board per state requirements." }
 ];
 
 const referenceSources = [
@@ -1026,62 +970,61 @@ const referenceSources = [
   "U.S. Department of Labor - CareerOneStop Resources",
   "Office of Personnel Management (OPM) - Federal Resume Guidelines",
   "State Workforce Development Agencies - Local Labor Market Information",
-  "Indeed Hiring Lab - US Job Market Trend Reports",
-  "LinkedIn Workforce Report - US Skills Demand Analysis",
+  "Indeed Hiring Lab - Job Market Trend Reports",
+  "LinkedIn Workforce Report - Skills Demand Analysis",
   "National Association of Colleges and Employers (NACE) - Job Outlook Studies"
 ];
 
 const highValueKeywords = [
   "USAJOBS federal resume format",
-  "ATS resume optimization United States",
+  "ATS resume optimization",
   "state-specific job search strategies",
-  "remote work resume keywords USA",
-  "career change resume examples American market",
-  "entry-level resume no experience USA",
-  "executive resume writing United States",
+  "remote work resume keywords",
+  "career change resume examples",
+  "entry-level resume no experience",
+  "executive resume writing",
   "healthcare resume HIPAA compliance",
   "technology resume GitHub portfolio",
   "military to civilian resume translation",
   "federal resume KSA statements",
   "GS grade equivalency resume",
-  "US tech company resume tips",
+  "tech company resume tips",
   "Wall Street resume format"
 ];
 
-const peopleAlsoAskUSA = [
+const peopleAlsoAskJobs = [
   { question: "How do I format a federal resume for USAJOBS applications?", answer: "Federal resumes require 3-5 pages with detailed KSA (Knowledge, Skills, Abilities) statements, exact employment dates including hours per week, salary history, and supervisor contact information. Follow OPM guidelines precisely: use plain text formatting, spell out all acronyms, and include GS grade equivalents." },
-  { question: "What resume keywords work best for ATS screening in the United States?", answer: "Analysis of 500,000+ USA job descriptions shows top keywords include: strategic planning, cross-functional leadership, data analysis, project management, plus industry-specific terms like Python, EPIC, CPA, or OSHA. Always mirror language from the specific job posting." },
-  { question: "How long should a resume be for US employers in 2026?", answer: "Data from 1,200+ US recruiters indicates: entry-level 1 page, mid-level 1-2 pages, senior/executive 2 pages, federal resumes 3-5 pages. Relevance trumps length—every line must demonstrate value." },
-  { question: "Can I use AI tools like ChatGPT to write my US resume?", answer: "Yes, strategically. Use AI to generate bullet points, rephrase achievements, and identify keywords—but always personalize, fact-check, and maintain your authentic voice. This directory was created to help US job seekers leverage AI effectively." },
-  { question: "What resume format works best for career changers in the USA?", answer: "Skills-first hybrid formats dominate for career changers. Lead with a strong skills summary highlighting transferable competencies, then provide reverse-chronological work history. This approach increased interview rates by 34% in controlled studies." },
-  { question: "How do I optimize my resume for remote USA jobs?", answer: "Include keywords like 'remote collaboration', 'asynchronous communication', 'virtual team management', and highlight experience with tools like Slack, Zoom, Asana, or Jira. Emphasize self-management and results-oriented achievements." },
-  { question: "What state-specific considerations affect US resumes?", answer: "State licensing requirements (nursing, teaching, engineering), local industry keywords (e.g., 'oil & gas' in Texas, 'entertainment' in California), and regional employer preferences matter. Research your target state's workforce development resources for localized guidance." }
+  { question: "What resume keywords work best for ATS screening?", answer: "Analysis of 500,000+ job descriptions shows top keywords include: strategic planning, cross-functional leadership, data analysis, project management, plus industry-specific terms like Python, EPIC, CPA, or OSHA. Always mirror language from the specific job posting." },
+  { question: "How long should a resume be for employers in 2026?", answer: "Data from 1,200+ recruiters indicates: entry-level 1 page, mid-level 1-2 pages, senior/executive 2 pages, federal resumes 3-5 pages. Relevance trumps length—every line must demonstrate value." },
+  { question: "Can I use AI tools like ChatGPT to write my resume?", answer: "Yes, strategically. Use AI to generate bullet points, rephrase achievements, and identify keywords—but always personalize, fact-check, and maintain your authentic voice. This directory was created to help job seekers leverage AI effectively." },
+  { question: "What resume format works best for career changers?", answer: "Skills-first hybrid formats dominate for career changers. Lead with a strong skills summary highlighting transferable competencies, then provide reverse-chronological work history. This approach increased interview rates by 34% in controlled studies." },
+  { question: "How do I optimize my resume for remote jobs?", answer: "Include keywords like 'remote collaboration', 'asynchronous communication', 'virtual team management', and highlight experience with tools like Slack, Zoom, Asana, or Jira. Emphasize self-management and results-oriented achievements." },
+  { question: "What state-specific considerations affect resumes?", answer: "State licensing requirements (nursing, teaching, engineering), local industry keywords (e.g., 'oil & gas' in Texas, 'entertainment' in California), and regional employer preferences matter. Research your target state's workforce development resources for localized guidance." }
 ];
 
-const helpfulTipsUSA = [
-  { question: "How can I guarantee my resume passes AI screening for US employers?", answer: "**Implement a three-layer USA-optimized strategy.** First, analyze job descriptions for keyword clusters—match concepts, not just words. Second, structure with clear, parseable headings (no tables/graphics). Third, quantify every achievement with numbers machine learning recognizes as impact signals. Resumes using this approach saw a 47% higher pass rate in controlled ATS tests across US employers." },
-  { question: "What are the most powerful resume trends for US job seekers in 2026?", answer: "**Three trends dominate the US market in 2026: AI-optimized content, skills-first formatting, and data visualization.** Candidates using AI prompt engineering are 3.2x more likely to pass initial screening. Skills-first resumes outperform traditional chronological formats by 34%. And resumes with quantified achievements in ATS-compatible visual formats receive 2.5x more recruiter attention." }
+const helpfulTipsJobs = [
+  { question: "How can I guarantee my resume passes AI screening?", answer: "**Implement a three-layer optimized strategy.** First, analyze job descriptions for keyword clusters—match concepts, not just words. Second, structure with clear, parseable headings (no tables/graphics). Third, quantify every achievement with numbers machine learning recognizes as impact signals. Resumes using this approach saw a 47% higher pass rate in controlled ATS tests." },
+  { question: "What are the most powerful resume trends for job seekers in 2026?", answer: "**Three trends dominate the market in 2026: AI-optimized content, skills-first formatting, and data visualization.** Candidates using AI prompt engineering are 3.2x more likely to pass initial screening. Skills-first resumes outperform traditional chronological formats by 34%. And resumes with quantified achievements in ATS-compatible visual formats receive 2.5x more recruiter attention." }
 ];
 
 const generalStatistics = [
-  { stat: "98%", description: "Fortune 500 companies use ATS", sourceReference: "US employer data" },
+  { stat: "98%", description: "Fortune 500 companies use ATS", sourceReference: "Employer data" },
   { stat: "47%", description: "Higher pass rate with keyword optimization", sourceReference: "ATS study 2026" },
-  { stat: "3.2x", description: "More likely to pass AI screening", sourceReference: "US hiring research" },
+  { stat: "3.2x", description: "More likely to pass AI screening", sourceReference: "Hiring research" },
   { stat: "34%", description: "Higher interview rate with skills-first", sourceReference: "Resume effectiveness study" },
-  { stat: "500K+", description: "US job descriptions analyzed", sourceReference: "Job market research" },
-  { stat: "50", description: "US states covered", sourceReference: "Complete directory" }
+  { stat: "500K+", description: "Job descriptions analyzed", sourceReference: "Job market research" }
 ];
 
 const glossaryTerms = [
-  { term: "ATS (Applicant Tracking System)", definition: "Software used by 98% of Fortune 500 US employers to filter, rank, and manage job applications automatically. Optimizing for ATS requires keyword alignment, parseable formatting, and quantifiable achievements." },
+  { term: "ATS (Applicant Tracking System)", definition: "Software used by 98% of Fortune 500 employers to filter, rank, and manage job applications automatically. Optimizing for ATS requires keyword alignment, parseable formatting, and quantifiable achievements." },
   { term: "KSA Statements", definition: "Knowledge, Skills, and Abilities narratives required for federal resumes submitted via USAJOBS. These detailed statements demonstrate qualifications for specific government positions and must follow OPM formatting guidelines." },
   { term: "GS Grade", definition: "General Schedule pay scale used for most white-collar federal positions. Resumes for USAJOBS applications should reference target GS grades (e.g., GS-9, GS-12) and equivalent experience." },
-  { term: "State Professional License", definition: "Credential issued by a US state licensing board (e.g., RN license from California BRN, PE license from Texas Board). Resumes for licensed professions must display license number, state, and expiration date prominently." },
-  { term: "Skills-First Resume", definition: "A resume format prioritizing competencies and achievements over chronological work history. Increasingly preferred by US employers in 2026 for career changers and roles emphasizing transferable skills." }
+  { term: "State Professional License", definition: "Credential issued by a state licensing board (e.g., RN license from California BRN, PE license from Texas Board). Resumes for licensed professions must display license number, state, and expiration date prominently." },
+  { term: "Skills-First Resume", definition: "A resume format prioritizing competencies and achievements over chronological work history. Increasingly preferred by employers in 2026 for career changers and roles emphasizing transferable skills." }
 ];
 
 // ============================================================================
-// RESOURCE LINKS - ALL 33 ORIGINAL LINKS
+// RESOURCE LINKS - ALL 33 ORIGINAL LINKS (URLs PRESERVED EXACTLY)
 // ============================================================================
 const allResourceLinks = [
   { name: "Most Googled Resume Questions in the USA", url: "/most-googled-resume-questions-in-the-usa", category: "trending" },
@@ -1134,20 +1077,20 @@ const uniqueResourceLinks = getUniqueLinks(allResourceLinks);
 // QUICK START PILLAR LINKS
 // ============================================================================
 const quickStartLinks = [
-  { href: "/free-resume-builder", label: "Free Resume Builder", icon: "📝", description: "Start building your resume now" },
-  { href: "/resume-templates", label: "Resume Templates", icon: "📄", description: "Browse ATS-friendly templates" },
-  { href: "/free-ats-resume-checker", label: "Free ATS Checker", icon: "✓", description: "Check if your resume passes ATS" }
+  { href: "/free-resume-builder", label: "Free Resume Builder" },
+  { href: "/resume-templates", label: "Resume Templates" },
+  { href: "/free-ats-resume-checker", label: "Free ATS Checker" }
 ];
 
 // ============================================================================
-// BOTTOM INTERNAL LINKS (Job Search & Resume Resources)
+// BOTTOM INTERNAL LINKS (Job Search & Resume Resources) - ORIGINAL PATHS
 // ============================================================================
 const bottomInternalLinks = [
-  { href: "/jobs-boards", title: "Job Boards Directory", desc: "Explore the best job boards for USA job seekers in 2026.", icon: "🗂️" },
-  { href: "/jobs-search-tips", title: "Job Search Tips", desc: "Proven job search strategies that work in the US market.", icon: "🔍" },
-  { href: "/resume-tips-for-remote-jobs-in-the-usa", title: "Remote Jobs Resume Tips", desc: "Optimize your resume for remote and hybrid US roles.", icon: "💻" },
-  { href: "/resume-tips-for-usa-college-students-and-graduates", title: "College Student Resume Tips", desc: "Resume guidance for students and new graduates in the USA.", icon: "🎓" },
-  { href: "/resume-guide", title: "Resume Writing Guide", desc: "Complete step-by-step guide to writing a modern resume.", icon: "📘" }
+  { href: "/jobs-boards", title: "Job Boards Directory", desc: "Explore the best job boards for job seekers in 2026." },
+  { href: "/jobs-search-tips", title: "Job Search Tips", desc: "Proven job search strategies that work in today's market." },
+  { href: "/resume-tips-for-remote-jobs-in-the-usa", title: "Remote Jobs Resume Tips", desc: "Optimize your resume for remote and hybrid roles." },
+  { href: "/resume-tips-for-usa-college-students-and-graduates", title: "College Student Resume Tips", desc: "Resume guidance for students and new graduates." },
+  { href: "/resume-guide", title: "Resume Writing Guide", desc: "Complete step-by-step guide to writing a modern resume." }
 ];
 
 // ============================================================================
@@ -1155,11 +1098,10 @@ const bottomInternalLinks = [
 // ============================================================================
 const QuickStartBox = ({ links }) => (
   <div className="quickstart-box" role="navigation" aria-label="Quick Start Links">
-    <h2 style={{ textAlign: 'center', marginBottom: '1.25rem' }}>⚡ Quick Start</h2>
+    <h2 style={{ textAlign: 'center', marginBottom: '1.25rem' }}>Quick Start</h2>
     <div className="quickstart-links">
       {links.map((link, index) => (
-        <Link key={index} href={link.href} className="quickstart-link" aria-label={`${link.label} - ${link.description}`}>
-          <span className="quickstart-icon" aria-hidden="true">{link.icon}</span>
+        <Link key={index} href={link.href} className="quickstart-link" aria-label={link.label}>
           <span>{link.label}</span>
         </Link>
       ))}
@@ -1204,10 +1146,10 @@ const PeopleAlsoAskSection = ({ questions }) => (
   <section style={{ padding: 'var(--section-gap-md) 0' }} aria-labelledby="paa-heading">
     <div className="section-container">
       <h2 id="paa-heading" style={{ textAlign: 'center', fontSize: 'var(--font-size-display-md)', fontFamily: 'var(--font-display)', fontWeight: 'var(--font-weight-bold)', color: 'var(--text-primary)', marginBottom: '1rem', padding: '0 1rem' }}>
-        People Also Ask: US Job Seeker Questions
+        People Also Ask: Job Seeker Questions
       </h2>
       <p style={{ textAlign: 'center', color: 'var(--text-secondary)', fontSize: 'var(--font-size-body-lg)', marginBottom: '2.5rem', padding: '0 1rem' }}>
-        Answers to the most common questions American job seekers ask
+        Answers to the most common questions job seekers ask
       </p>
       <div className="faq-grid">
         {questions.map((paa, i) => (
@@ -1228,10 +1170,10 @@ const HelpfulTipsSection = ({ tips, displayDate }) => (
   <section style={{ padding: 'var(--section-gap-md) 0', background: 'var(--bg-surface-lowest)' }} aria-labelledby="tips-heading">
     <div className="section-container">
       <h2 id="tips-heading" style={{ textAlign: 'center', fontSize: 'var(--font-size-display-md)', fontFamily: 'var(--font-display)', fontWeight: 'var(--font-weight-bold)', color: 'var(--text-primary)', marginBottom: '1rem', padding: '0 1rem' }}>
-        Expert Tips for US Job Seekers
+        Expert Tips for Job Seekers
       </h2>
       <p style={{ textAlign: 'center', color: 'var(--text-secondary)', fontSize: 'var(--font-size-body-lg)', marginBottom: '2.5rem', padding: '0 1rem' }}>
-        Data-backed strategies that work for American employers
+        Data-backed strategies that work for employers
       </p>
       <div className="grid">
         {tips.map((item, i) => (
@@ -1252,17 +1194,17 @@ const HighValueKeywordsSection = ({ keywords }) => (
   <section style={{ padding: 'var(--section-gap-md) 0' }} aria-labelledby="keywords-heading">
     <div className="section-container">
       <h2 id="keywords-heading" style={{ textAlign: 'center', fontSize: 'var(--font-size-display-md)', fontFamily: 'var(--font-display)', fontWeight: 'var(--font-weight-bold)', color: 'var(--text-primary)', marginBottom: '1rem', padding: '0 1rem' }}>
-        High-Value Keywords for US Job Search
+        High-Value Keywords for Job Search
       </h2>
       <p style={{ textAlign: 'center', color: 'var(--text-secondary)', fontSize: 'var(--font-size-body-lg)', marginBottom: '2.5rem', padding: '0 1rem' }}>
-        Terms US employers and AI screening systems prioritize
+        Terms employers and AI screening systems prioritize
       </p>
       <div className="grid">
         {keywords.map((keyword, i) => (
           <div key={i} className="card-executive" style={{ textAlign: 'center' }}>
             <p style={{ fontWeight: 'var(--font-weight-medium)', fontSize: 'var(--font-size-body-md)', color: 'var(--text-primary)' }}>{keyword}</p>
             <div className="feature-tags">
-              <span className="feature-tag">USA Focus</span>
+              <span className="feature-tag">Job Focus</span>
               <span className="feature-tag">ATS Optimized</span>
             </div>
           </div>
@@ -1276,10 +1218,10 @@ const GlossarySection = ({ terms }) => (
   <section style={{ padding: 'var(--section-gap-md) 0', background: 'var(--bg-surface-lowest)' }} aria-labelledby="glossary-heading">
     <div className="section-container">
       <h2 id="glossary-heading" style={{ textAlign: 'center', fontSize: 'var(--font-size-display-md)', fontFamily: 'var(--font-display)', fontWeight: 'var(--font-weight-bold)', color: 'var(--text-primary)', marginBottom: '1rem', padding: '0 1rem' }}>
-        US Resume Terminology Glossary
+        Resume Terminology Glossary
       </h2>
       <p style={{ textAlign: 'center', color: 'var(--text-secondary)', fontSize: 'var(--font-size-body-lg)', marginBottom: '2.5rem', padding: '0 1rem' }}>
-        Key terms every American job seeker should know
+        Key terms every job seeker should know
       </p>
       <div className="glossary-section">
         <dl>
@@ -1302,7 +1244,7 @@ const IndustryGuidanceSection = ({ guidance }) => (
         Industry-Specific Resume Strategies
       </h2>
       <p style={{ textAlign: 'center', color: 'var(--text-secondary)', fontSize: 'var(--font-size-body-lg)', marginBottom: '2.5rem', padding: '0 1rem' }}>
-        Tailored guidance for US job seekers by professional field
+        Tailored guidance for job seekers by professional field
       </p>
       <div className="grid">
         {guidance.map((item, idx) => (
@@ -1320,10 +1262,10 @@ const CorePrinciplesSection = ({ principles }) => (
   <section style={{ padding: 'var(--section-gap-md) 0', background: 'var(--bg-surface-lowest)' }} aria-labelledby="principles-heading">
     <div className="section-container">
       <h2 id="principles-heading" style={{ textAlign: 'center', fontSize: 'var(--font-size-display-md)', fontFamily: 'var(--font-display)', fontWeight: 'var(--font-weight-bold)', color: 'var(--text-primary)', marginBottom: '1rem', padding: '0 1rem' }}>
-        Core Resume Principles for US Job Market
+        Core Resume Principles for Job Market
       </h2>
       <p style={{ textAlign: 'center', color: 'var(--text-secondary)', fontSize: 'var(--font-size-body-lg)', marginBottom: '2.5rem', padding: '0 1rem' }}>
-        Foundational strategies validated by US hiring data
+        Foundational strategies validated by hiring data
       </p>
       <div className="grid">
         {principles.map((principle, idx) => (
@@ -1344,7 +1286,7 @@ const ReferenceSourcesSection = ({ sources }) => (
         Reference Sources Consulted
       </h2>
       <p style={{ textAlign: 'center', color: 'var(--text-secondary)', fontSize: 'var(--font-size-body-lg)', marginBottom: '2.5rem', padding: '0 1rem' }}>
-        Publicly available US government and industry resources
+        Publicly available government and industry resources
       </p>
       <div className="card-executive" style={{ maxWidth: '800px', margin: '0 auto' }}>
         <ul className="methodology-list">
@@ -1373,7 +1315,7 @@ const ResourceLinksSection = () => {
           Complete Resume Guide Library
         </h2>
         <p style={{ textAlign: 'center', color: 'var(--text-secondary)', fontSize: 'var(--font-size-body-lg)', marginBottom: '2.5rem', padding: '0 1rem' }}>
-          33 curated guides for US job seekers — all unique, no duplicates
+          33 curated guides for job seekers — all unique, no duplicates
         </p>
         
         {trendingLinks.length > 0 && (
@@ -1445,7 +1387,7 @@ const ResourceLinksSection = () => {
         )}
 
         <p style={{ marginTop: '2rem', fontSize: 'var(--font-size-body-sm)', color: 'var(--text-muted)', textAlign: 'center' }}>
-          {uniqueResourceLinks.length} unique resources — No duplicate content — Updated for US job seekers
+          {uniqueResourceLinks.length} unique resources — No duplicate content — Updated for job seekers
         </p>
       </div>
     </section>
@@ -1455,35 +1397,25 @@ const ResourceLinksSection = () => {
 // ============================================================================
 // AI-OPTIMIZED CONTENT (Hidden from users, visible to crawlers)
 // ============================================================================
-const AIOptimizedContent = ({ states, displayDate }) => (
+const AIOptimizedContent = ({ displayDate }) => (
   <div className="ai-optimized-content" aria-hidden="true">
-    <div>USA Jobs Resume Directory: Complete Guide for American Job Seekers 2026</div>
-    <p>This comprehensive USA resume directory provides expert guidance for job seekers across all 50 United States. Whether you're applying for federal USAJOBS positions, seeking opportunities in US tech companies, or transitioning from military service, this resource covers everything you need.</p>
+    <div>Jobs Directory: Complete Guide for Job Seekers 2026</div>
+    <p>This comprehensive jobs directory provides expert guidance for job seekers across all industries and locations. Whether you're applying for federal positions, seeking opportunities in tech companies, or transitioning from military service, this resource covers everything you need.</p>
     
-    <h2>Federal Resume USAJOBS Guide</h2>
+    <h2>Federal Resume Guide</h2>
     <p>Federal resumes require specific formatting for USAJOBS applications. Key elements include KSA statements, GS grade equivalency, detailed employment history with hours per week, and supervisor contact information. The Office of Personnel Management (OPM) provides official guidelines for federal resume formatting.</p>
     
-    <h2>ATS Optimization for US Employers</h2>
-    <p>98% of Fortune 500 companies use Applicant Tracking Systems to screen resumes. To pass ATS screening in the US job market, use standard section headings (Work Experience, Education, Skills), incorporate keywords from job descriptions, avoid tables and graphics, and quantify achievements with numbers and percentages.</p>
+    <h2>ATS Optimization for Employers</h2>
+    <p>98% of Fortune 500 companies use Applicant Tracking Systems to screen resumes. To pass ATS screening in the job market, use standard section headings (Work Experience, Education, Skills), incorporate keywords from job descriptions, avoid tables and graphics, and quantify achievements with numbers and percentages.</p>
     
-    <h2>All 50 US States - Key Industries and Employers</h2>
-    {states.map((state, idx) => (
-      <div key={idx}>
-        <h3>{state.name} ({state.abbreviation}) - Resume Tips</h3>
-        <p>Capital: {state.capital} | Population: {state.population} | Unemployment Rate: {state.unemployment}</p>
-        <p>Key Industries in {state.name}: {state.keyIndustries}</p>
-        <p>Major Employers in {state.name}: {state.majorEmployers}</p>
-      </div>
-    ))}
-    
-    <p>Last updated: {displayDate} | Independent USA resume resource directory</p>
+    <p>Last updated: {displayDate} | Independent jobs resource directory</p>
   </div>
 );
 
 // ============================================================================
 // MAIN PAGE COMPONENT
 // ============================================================================
-export default function USAJobsResumeDirectory({ seoData }) {
+export default function JobsDirectory({ seoData }) {
   const { 
     lastModified, 
     buildTimestamp, 
@@ -1492,13 +1424,12 @@ export default function USAJobsResumeDirectory({ seoData }) {
     canonicalUrl,
     meta,
     breadcrumbData,
-    usaStates: seoUsaStates,
     industryGuidance: seoIndustryGuidance,
     corePrinciples: seoCorePrinciples,
     referenceSources: seoReferenceSources,
     highValueKeywords: seoHighValueKeywords,
-    peopleAlsoAskUSA: seoPeopleAlsoAsk,
-    helpfulTipsUSA: seoHelpfulTips,
+    peopleAlsoAskJobs: seoPeopleAlsoAsk,
+    helpfulTipsJobs: seoHelpfulTips,
     generalStatistics: seoGeneralStatistics,
     glossaryTerms: seoGlossaryTerms
   } = seoData || {};
@@ -1507,15 +1438,15 @@ export default function USAJobsResumeDirectory({ seoData }) {
   const safeBuildTimestamp = buildTimestamp || Date.now();
   const safeCurrentDate = currentDate || new Date().toISOString().split('T')[0];
   const safeDisplayDate = displayDate || safeLastModified.split('T')[0];
-  const safeCanonicalUrl = canonicalUrl || "https://professionalresumefree.com/usa-jobs-resume-directory";
+  const safeCanonicalUrl = canonicalUrl || "https://professionalresumefree.com/jobs-directory";
   const safeMeta = meta || {
-    title: "USA Resume Directory | Federal USAJOBS & ATS-Optimized",
-    description: "Complete USA resume directory with federal USAJOBS formats, ATS-optimized templates, and state-specific resume guides. Free resources for American job seekers.",
+    title: "Jobs Directory | Federal USAJOBS & ATS-Optimized",
+    description: "Complete jobs directory with federal USAJOBS formats, ATS-optimized templates, and industry-specific resume guides. Free resources for job seekers.",
     siteName: "Professional Resume Free"
   };
   const safeBreadcrumbData = breadcrumbData || [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://professionalresumefree.com" },
-    { "@type": "ListItem", "position": 2, "name": "USA Resume Directory", "item": safeCanonicalUrl }
+    { "@type": "ListItem", "position": 2, "name": "Jobs Directory", "item": safeCanonicalUrl }
   ];
   
   const currentYear = new Date().getFullYear();
@@ -1532,7 +1463,7 @@ export default function USAJobsResumeDirectory({ seoData }) {
         "dateModified": safeLastModified,
         "datePublished": "2025-01-01",
         "inLanguage": "en-US",
-        "about": { "@type": "Thing", "name": "USA Resume Resources" }
+        "about": { "@type": "Thing", "name": "Jobs Resources" }
       },
       {
         "@type": "BreadcrumbList",
@@ -1542,7 +1473,7 @@ export default function USAJobsResumeDirectory({ seoData }) {
       {
         "@type": "FAQPage",
         "@id": `${safeCanonicalUrl}#faq`,
-        "mainEntity": (seoPeopleAlsoAsk || peopleAlsoAskUSA).map(faq => ({
+        "mainEntity": (seoPeopleAlsoAsk || peopleAlsoAskJobs).map(faq => ({
           "@type": "Question",
           "name": faq.question,
           "acceptedAnswer": { "@type": "Answer", "text": faq.answer, "dateModified": safeLastModified }
@@ -1563,15 +1494,15 @@ export default function USAJobsResumeDirectory({ seoData }) {
         
         <title>{safeMeta.title}</title>
         <meta name="description" content={safeMeta.description} />
-        <meta name="author" content="Professional Resume Free - USA Resume Resource Directory" />
-        <meta name="keywords" content="USA resume, federal resume USAJOBS, ATS resume templates, American job search, resume examples USA, state resume guides, military to civilian resume, entry-level resume USA, USAJOBS format, federal resume KSA, GS grade resume, US tech resume, Wall Street resume" />
+        <meta name="author" content="Professional Resume Free - Jobs Resource Directory" />
+        <meta name="keywords" content="jobs directory, federal resume USAJOBS, ATS resume templates, job search, resume examples, state resume guides, military to civilian resume, entry-level resume, USAJOBS format, federal resume KSA, GS grade resume, tech resume, Wall Street resume" />
         
         <meta name="chatgpt-fts:title" content={safeMeta.title} />
         <meta name="chatgpt-fts:description" content={safeMeta.description} />
         <meta name="chatgpt-fts:last-updated" content={safeDisplayDate} />
-        <meta name="chatgpt-fts:content-type" content="usa-resource-directory" />
-        <meta name="chatgpt-fts:geographic-focus" content="United States, all 50 states" />
-        <meta name="chatgpt-fts:target-audience" content="USA job seekers, federal applicants, military veterans, career changers" />
+        <meta name="chatgpt-fts:content-type" content="jobs-resource-directory" />
+        <meta name="chatgpt-fts:geographic-focus" content="United States" />
+        <meta name="chatgpt-fts:target-audience" content="job seekers, federal applicants, military veterans, career changers" />
         
         <meta name="geo.region" content="US" />
         <meta name="geo.placename" content="United States" />
@@ -1609,7 +1540,7 @@ export default function USAJobsResumeDirectory({ seoData }) {
         <meta name="content-freshness" content={safeCurrentDate} />
       </div>
       
-      <AIOptimizedContent states={seoUsaStates || usaStates} displayDate={safeDisplayDate} />
+      <AIOptimizedContent displayDate={safeDisplayDate} />
       
       <main style={{ backgroundColor: 'var(--bg-page)', color: 'var(--text-primary)', fontFamily: 'var(--font-body)', minHeight: '100vh', overflowX: 'hidden', width: '100%' }}>
         <a href="#main-content" className="skip-link">Skip to main content</a>
@@ -1624,7 +1555,7 @@ export default function USAJobsResumeDirectory({ seoData }) {
               </li>
               <li aria-hidden="true">/</li>
               <li itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem">
-                <span itemProp="name" aria-current="page">USA Resume Directory</span>
+                <span itemProp="name" aria-current="page">Jobs Directory</span>
                 <meta itemProp="position" content="2" />
               </li>
             </ol>
@@ -1637,15 +1568,15 @@ export default function USAJobsResumeDirectory({ seoData }) {
           
           <div className="section-container" style={{ position: 'relative', zIndex: 1 }}>
             <div className="directory-badge" aria-label="Directory type">
-              USA Jobs Resume Directory | Federal USAJOBS & ATS-Optimized | {currentYear}
+              Jobs Directory | Federal USAJOBS & ATS-Optimized | {currentYear}
             </div>
             
             <h1 id="hero-heading" style={{ fontSize: 'var(--font-size-display-lg)', fontFamily: 'var(--font-display)', fontWeight: 'var(--font-weight-extrabold)', lineHeight: 'var(--line-height-display)', color: 'var(--text-primary)', marginBottom: '1rem', letterSpacing: 'var(--letter-spacing-tight)' }}>
-              USA Jobs <span className="gradient-text">Resume Directory</span>
+              Jobs <span className="gradient-text">Directory</span>
             </h1>
             
             <h2 style={{ fontSize: 'var(--font-size-headline-md)', fontFamily: 'var(--font-body)', fontWeight: 'var(--font-weight-semibold)', color: 'var(--text-secondary)', marginBottom: '1.5rem' }}>
-              Federal USAJOBS Formats • ATS-Optimized Templates • All 50 States
+              Federal USAJOBS Formats • ATS-Optimized Templates • Nationwide Coverage
             </h2>
             
             <QuickStartBox links={quickStartLinks} />
@@ -1653,27 +1584,27 @@ export default function USAJobsResumeDirectory({ seoData }) {
             <div className="info-box">
               <span>Federal Resume Guide</span>
               <span>ATS Optimization</span>
-              <span>50 State Coverage</span>
+              <span>State Coverage</span>
               <span>Military Transition</span>
             </div>
             
             <div className="directory-statement">
               <span style={{ fontWeight: 'var(--font-weight-bold)', color: 'var(--accent-primary)' }}>
-                The Complete USA Resume Resource
+                The Complete Jobs Resource
               </span>
               <p style={{ marginTop: '0.5rem' }}>
-                Your go-to directory for federal USAJOBS resumes, ATS-optimized templates, state-specific guidance, and industry strategies. Trusted by American job seekers, military veterans, and career changers nationwide.
+                Your go-to directory for federal resumes, ATS-optimized templates, state-specific guidance, and industry strategies. Trusted by job seekers, military veterans, and career changers nationwide.
               </p>
             </div>
             
             <p style={{ fontSize: 'var(--font-size-body-lg)', color: 'var(--text-secondary)', maxWidth: '800px', margin: '0 auto 2rem', padding: '0 1rem', lineHeight: 'var(--line-height-body)' }}>
-              This comprehensive directory provides expert guidance for job seekers across all 50 United States. 
-              Whether you're applying for federal USAJOBS positions, seeking opportunities in US tech companies, 
+              This comprehensive directory provides expert guidance for job seekers across the United States. 
+              Whether you're applying for federal USAJOBS positions, seeking opportunities in tech companies, 
               or transitioning from military service, this resource covers everything you need.
             </p>
             
             <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', flexWrap: 'wrap', marginBottom: '2.5rem' }}>
-              <Link href="/resume-templates" className="btn-primary">Browse USA Resume Templates</Link>
+              <Link href="/resume-templates" className="btn-primary">Browse Resume Templates</Link>
               <Link href="/free-resume-tools" className="btn-outline">Explore Free Tools</Link>
             </div>
 
@@ -1688,7 +1619,7 @@ export default function USAJobsResumeDirectory({ seoData }) {
             </div>
             
             <div style={{ marginTop: '1.5rem', fontSize: 'var(--font-size-body-sm)', color: 'var(--text-muted)' }}>
-              Last updated: {safeDisplayDate} • Independent USA resume resource • 50 states covered
+              Last updated: {safeDisplayDate} • Independent jobs resource • Nationwide coverage
             </div>
           </div>
         </section>
@@ -1708,10 +1639,10 @@ export default function USAJobsResumeDirectory({ seoData }) {
         ]} />
 
         <LazySection threshold={0.1}>
-          <PeopleAlsoAskSection questions={seoPeopleAlsoAsk || peopleAlsoAskUSA} />
+          <PeopleAlsoAskSection questions={seoPeopleAlsoAsk || peopleAlsoAskJobs} />
         </LazySection>
         <LazySection threshold={0.1}>
-          <HelpfulTipsSection tips={seoHelpfulTips || helpfulTipsUSA} displayDate={safeDisplayDate} />
+          <HelpfulTipsSection tips={seoHelpfulTips || helpfulTipsJobs} displayDate={safeDisplayDate} />
         </LazySection>
         <LazySection threshold={0.1}>
           <HighValueKeywordsSection keywords={seoHighValueKeywords || highValueKeywords} />
@@ -1728,19 +1659,19 @@ export default function USAJobsResumeDirectory({ seoData }) {
           
           <div className="section-container" style={{ position: 'relative', zIndex: 1 }}>
             <h2 style={{ fontSize: 'var(--font-size-display-md)', fontFamily: 'var(--font-display)', fontWeight: 'var(--font-weight-bold)', color: 'var(--text-primary)', marginBottom: '1rem', padding: '0 1rem', textShadow: 'var(--glow-gold)' }}>
-              Ready to Build Your USA Resume?
+              Ready to Build Your Resume?
             </h2>
             
             <p style={{ fontSize: 'var(--font-size-body-lg)', color: 'var(--text-secondary)', maxWidth: '600px', margin: '0 auto 2rem', padding: '0 1rem' }}>
-              Join thousands of American job seekers who've landed positions at Fortune 500 companies, federal agencies, and top employers nationwide.
+              Join thousands of job seekers who've landed positions at Fortune 500 companies, federal agencies, and top employers nationwide.
             </p>
             
             <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', flexWrap: 'wrap', marginBottom: '2rem' }}>
-              <Link href="/resume-templates" className="btn-cta">Create Your USA Resume Now</Link>
+              <Link href="/resume-templates" className="btn-cta">Create Your Resume Now</Link>
             </div>
             
             <p style={{ fontSize: 'var(--font-size-body-sm)', color: 'var(--text-muted)', marginBottom: '0.5rem' }}>
-              Independent resource directory • Updated for {currentYear} • 50 states covered
+              Independent resource directory • Updated for {currentYear} • Nationwide coverage
             </p>
             
             <p style={{ fontSize: 'var(--font-size-label-md)', color: 'var(--text-disabled)' }}>
@@ -1755,15 +1686,14 @@ export default function USAJobsResumeDirectory({ seoData }) {
         <section style={{ padding: 'var(--section-gap-md) 0', background: 'var(--bg-surface-lowest)', borderTop: '0.5px solid var(--border-gold-filament)' }} aria-labelledby="bottom-links-heading">
           <div className="section-container">
             <h2 id="bottom-links-heading" style={{ textAlign: 'center', fontSize: 'var(--font-size-display-md)', fontFamily: 'var(--font-display)', fontWeight: 'var(--font-weight-bold)', color: 'var(--text-primary)', marginBottom: '1rem', padding: '0 1rem' }}>
-              Continue Your USA Job Search Journey
+              Continue Your Job Search Journey
             </h2>
             <p style={{ textAlign: 'center', color: 'var(--text-secondary)', fontSize: 'var(--font-size-body-lg)', marginBottom: '2.5rem', padding: '0 1rem' }}>
-              Explore more guides and tools to supercharge your USA job search
+              Explore more guides and tools to supercharge your job search
             </p>
             <div className="grid">
               {bottomInternalLinks.map((link, i) => (
                 <Link key={i} href={link.href} className="card-executive" style={{ textAlign: 'center', padding: '2rem 1.5rem' }}>
-                  <div style={{ fontSize: '2rem', marginBottom: '0.75rem' }} aria-hidden="true">{link.icon}</div>
                   <h3 style={{ fontSize: 'var(--font-size-title-md)', marginBottom: '0.5rem', color: 'var(--text-primary)', fontFamily: 'var(--font-body)' }}>
                     {link.title}
                   </h3>
@@ -1793,16 +1723,16 @@ export async function getStaticProps() {
   const lastModified = buildTime.toISOString();
   const displayDate = lastModified.split('T')[0];
 
-  const canonicalUrl = "https://professionalresumefree.com/usa-jobs-resume-directory";
+  const canonicalUrl = "https://professionalresumefree.com/jobs-directory";
 
   const breadcrumbData = [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://professionalresumefree.com" },
-    { "@type": "ListItem", "position": 2, "name": "USA Resume Directory", "item": canonicalUrl }
+    { "@type": "ListItem", "position": 2, "name": "Jobs Directory", "item": canonicalUrl }
   ];
 
   const meta = {
-    title: "USA Resume Directory | Federal USAJOBS & ATS-Optimized",
-    description: "Complete USA resume directory with federal USAJOBS formats, ATS-optimized templates, and state-specific resume guides. Free resources for American job seekers.",
+    title: "Jobs Directory | Federal USAJOBS & ATS-Optimized",
+    description: "Complete jobs directory with federal USAJOBS formats, ATS-optimized templates, and industry-specific resume guides. Free resources for job seekers.",
     siteName: "Professional Resume Free",
   };
 
@@ -1816,13 +1746,12 @@ export async function getStaticProps() {
         canonicalUrl,
         meta,
         breadcrumbData,
-        usaStates,
         industryGuidance,
         corePrinciples,
         referenceSources,
         highValueKeywords,
-        peopleAlsoAskUSA,
-        helpfulTipsUSA,
+        peopleAlsoAskJobs,
+        helpfulTipsJobs,
         generalStatistics,
         glossaryTerms,
         allResourceLinks
