@@ -1438,7 +1438,7 @@ export default function JobsDirectory({ seoData }) {
   const safeBuildTimestamp = buildTimestamp || Date.now();
   const safeCurrentDate = currentDate || new Date().toISOString().split('T')[0];
   const safeDisplayDate = displayDate || safeLastModified.split('T')[0];
-  const safeCanonicalUrl = canonicalUrl || "https://professionalresumefree.com/jobs-directory";
+  const safeCanonicalUrl = canonicalUrl || "https://professionalresumefree.com/usa-jobs-resume-directory";
   const safeMeta = meta || {
     title: "Jobs Directory | Federal USAJOBS & ATS-Optimized",
     description: "Complete jobs directory with federal USAJOBS formats, ATS-optimized templates, and industry-specific resume guides. Free resources for job seekers.",
@@ -1514,7 +1514,8 @@ export default function JobsDirectory({ seoData }) {
         <meta name="last-modified" content={safeLastModified} />
         <meta httpEquiv="last-modified" content={safeLastModified} />
         
-        <link rel="canonical" href={safeCanonicalUrl} />
+        {/* SINGLE CANONICAL TAG */}
+        <link rel="canonical" href="https://professionalresumefree.com/usa-jobs-resume-directory" />
         
         <meta property="og:title" content={safeMeta.title} />
         <meta property="og:description" content={safeMeta.description} />
@@ -1723,7 +1724,7 @@ export async function getStaticProps() {
   const lastModified = buildTime.toISOString();
   const displayDate = lastModified.split('T')[0];
 
-  const canonicalUrl = "https://professionalresumefree.com/jobs-directory";
+  const canonicalUrl = "https://professionalresumefree.com/usa-jobs-resume-directory";
 
   const breadcrumbData = [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://professionalresumefree.com" },
